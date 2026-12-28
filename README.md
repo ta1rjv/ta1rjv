@@ -1,12 +1,12 @@
-<!-- TA1RJV | Engineering profile | Local, self-contained SVG assets -->
+<!-- Engineering profile | Local, self-contained SVG assets -->
 
 <div align="center">
-  <img src="assets/identity.svg" alt="TA1RJV — Cybersecurity &amp; Network Engineering. Infrastructure, traffic and defense." width="100%" />
+  <img src="assets/identity.svg" alt="Cybersecurity &amp; Network Engineering. Infrastructure, traffic and defense." width="100%" />
 </div>
 
 ## About
 
-I'm **TA1RJV**, an engineer with a focus on **cybersecurity and network engineering**. My work and independent technical study center on network infrastructure, traffic analysis, security controls, and the operation of resilient systems.
+I'm an engineer with a focus on **cybersecurity and network engineering**. My work and independent technical study center on network infrastructure, traffic analysis, security controls, and the operation of resilient systems.
 
 I approach security as a property of the entire system: how traffic is routed, where trust boundaries are enforced, what evidence is available, and whether the expected behavior can be verified. My RF and communications background informs how I think about signals, protocols, and measurement.
 
@@ -65,5 +65,5 @@ My communications background connects physical-layer measurement with protocol-l
 <div align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
   <br />
-  <sub>TA1RJV &nbsp;/&nbsp; Network engineering · Cybersecurity · Communications</sub>
+  <sub>Network engineering · Cybersecurity · Communications</sub>
 </div>

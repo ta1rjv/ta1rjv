@@ -1,4 +1,4 @@
-# TA1RJV / Profile v2
+# Profile v2
 
 1. Mevcut profil README dosyanızı yedekleyin.
 2. `README.md` ve `assets/` klasörünü profil reposunun kök dizinine yükleyin. Diğer mevcut dosyaları silmek gerekmez.
