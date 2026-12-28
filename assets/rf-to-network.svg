@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488" role="img" aria-labelledby="title desc"><title id="title">The medium changes. The evidence remains.</title><desc id="desc">A conceptual receiver chain with RF filtering and downconversion, ADC and I/Q samples, synchronization and QPSK decisions, FEC and frame validation, and recovered IP traffic with authorized capture and inspection. All waveform and constellation shapes are illustrative.</desc><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#29404b" stroke-opacity=".25" stroke-width=".7"/></pattern><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#62e4c7" stroke-width="1"/></marker><style>@media (prefers-reduced-motion: reduce) { .motion { display:none; } }</style></defs>
+<rect x="1" y="1" width="958" height="486" rx="14" fill="#0b141c" stroke="#29404b" stroke-width="1" />
+<rect x="2" y="2" width="956" height="484" rx="13" fill="url(#grid)" stroke="none" stroke-width="1" opacity=".65"/>
+<text x="32" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#62e4c7" text-anchor="start">07</text>
+<text x="68" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">SIGNAL TO PACKET</text>
+<text x="928" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="end">RF / SDR / NETWORK SECURITY</text>
+<path d="M32 45 H928" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="78" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#eef4f3" text-anchor="start">The medium changes. The evidence remains.</text>
+<text x="32" y="103" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#a8bbc2" text-anchor="start">Conceptual QPSK receiver chain for a radio link carrying IP traffic; protocol-dependent stages.</text>
+<rect x="32" y="133" width="168" height="206" rx="7" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="42" y="154" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#83b8e9" text-anchor="start">01 / RF FRONT END</text>
+<text x="42" y="288" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#eef4f3" text-anchor="start">RF → baseband</text>
+<text x="42" y="309" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">Filter · LNA · mixer</text>
+<g class="motion" opacity="0"><rect x="33" y="134" width="166" height="204" rx="7" fill="none" stroke="#83b8e9" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.025;0.05;0.165;0.19;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M200 237 H214" fill="none" stroke="#62e4c7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.175;0.205;0.23;1" dur="12s" repeatCount="indefinite"/><circle r="3.2" fill="#62e4c7"><animateMotion path="M200 237 H214" keyPoints="0;0;1;1" keyTimes="0;0.15;0.23;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<rect x="214" y="133" width="168" height="206" rx="7" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="224" y="154" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#83b8e9" text-anchor="start">02 / SAMPLE</text>
+<text x="224" y="288" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#eef4f3" text-anchor="start">Complex I/Q</text>
+<text x="224" y="309" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">ADC · sample clock</text>
+<g class="motion" opacity="0"><rect x="215" y="134" width="166" height="204" rx="7" fill="none" stroke="#83b8e9" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.205;0.23;0.345;0.37;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M382 237 H396" fill="none" stroke="#62e4c7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.355;0.385;0.41;1" dur="12s" repeatCount="indefinite"/><circle r="3.2" fill="#62e4c7"><animateMotion path="M382 237 H396" keyPoints="0;0;1;1" keyTimes="0;0.32999999999999996;0.41000000000000003;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<rect x="396" y="133" width="168" height="206" rx="7" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="406" y="154" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#c0a7ee" text-anchor="start">03 / DEMOD</text>
+<text x="406" y="288" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#eef4f3" text-anchor="start">Symbol decisions</text>
+<text x="406" y="309" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">Sync · equalize</text>
+<g class="motion" opacity="0"><rect x="397" y="134" width="166" height="204" rx="7" fill="none" stroke="#c0a7ee" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.385;0.41;0.525;0.55;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M564 237 H578" fill="none" stroke="#62e4c7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.51;0.535;0.565;0.59;1" dur="12s" repeatCount="indefinite"/><circle r="3.2" fill="#62e4c7"><animateMotion path="M564 237 H578" keyPoints="0;0;1;1" keyTimes="0;0.51;0.59;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<rect x="578" y="133" width="168" height="206" rx="7" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="588" y="154" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#f0ba73" text-anchor="start">04 / DECODE</text>
+<text x="588" y="288" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#eef4f3" text-anchor="start">Valid link frame</text>
+<text x="588" y="309" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">FEC* · CRC* · deframe</text>
+<g class="motion" opacity="0"><rect x="579" y="134" width="166" height="204" rx="7" fill="none" stroke="#f0ba73" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.565;0.59;0.705;0.73;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M746 237 H760" fill="none" stroke="#62e4c7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.69;0.715;0.745;0.77;1" dur="12s" repeatCount="indefinite"/><circle r="3.2" fill="#62e4c7"><animateMotion path="M746 237 H760" keyPoints="0;0;1;1" keyTimes="0;0.6900000000000001;0.77;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<rect x="760" y="133" width="168" height="206" rx="7" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="770" y="154" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#62e4c7" text-anchor="start">05 / INSPECT</text>
+<text x="770" y="288" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#eef4f3" text-anchor="start">IP / TCP / UDP</text>
+<text x="770" y="309" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">Capture · parse · IDS</text>
+<g class="motion" opacity="0"><rect x="761" y="134" width="166" height="204" rx="7" fill="none" stroke="#62e4c7" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.745;0.77;0.885;0.91;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M56 216 V181 M42 181 L56 196 L70 181 M46 216 H66" fill="none" stroke="#83b8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 203 H187" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80.00 203.00 L81.00 206.57 L82.00 209.97 L83.00 212.87 L84.00 214.99 L85.00 216.12 L86.00 216.11 L87.00 214.92 L88.00 212.63 L89.00 209.41 L90.00 205.52 L91.00 201.29 L92.00 197.11 L93.00 193.35 L94.00 190.36 L95.00 188.43 L96.00 187.76 L97.00 188.43 L98.00 190.40 L99.00 193.53 L100.00 197.53 L101.00 202.06 L102.00 206.72 L103.00 211.09 L104.00 214.77 L105.00 217.43 L106.00 218.82 L107.00 218.82 L108.00 217.43 L109.00 214.77 L110.00 211.09 L111.00 206.72 L112.00 202.06 L113.00 197.53 L114.00 193.53 L115.00 190.40 L116.00 188.43 L117.00 187.76 L118.00 188.43 L119.00 190.36 L120.00 193.35 L121.00 197.11 L122.00 201.29 L123.00 205.52 L124.00 209.41 L125.00 212.63 L126.00 214.92 L127.00 216.11 L128.00 216.12 L129.00 214.99 L130.00 212.87 L131.00 209.97 L132.00 206.57 L133.00 203.00 L134.00 199.56 L135.00 196.56 L136.00 194.23 L137.00 192.75 L138.00 192.21 L139.00 192.62 L140.00 193.90 L141.00 195.91 L142.00 198.45 L143.00 201.27 L144.00 204.13 L145.00 206.78 L146.00 209.01 L147.00 210.65 L148.00 211.58 L149.00 211.75 L150.00 211.16 L151.00 209.90 L152.00 208.09 L153.00 205.89 L154.00 203.49 L155.00 201.09 L156.00 198.89 L157.00 197.06 L158.00 195.76 L159.00 195.09 L160.00 195.09 L161.00 195.76 L162.00 197.06 L163.00 198.89 L164.00 201.09 L165.00 203.49 L166.00 205.89 L167.00 208.09 L168.00 209.90 L169.00 211.16 L170.00 211.75 L171.00 211.58 L172.00 210.65 L173.00 209.01 L174.00 206.78 L175.00 204.13 L176.00 201.27 L177.00 198.45 L178.00 195.91 L179.00 193.90 L180.00 192.62 L181.00 192.21 L182.00 192.75 L183.00 194.23 L184.00 196.56 L185.00 199.56 L186.00 203.00" fill="none" stroke="#83b8e9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="248" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#83b8e9" text-anchor="middle">RF VOLTAGE</text>
+<path d="M240 190 H365" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226" y="194" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#83b8e9" text-anchor="start">I</text>
+<path d="M244.00 190.00 L254.00 198.49 L264.00 202.00 L274.00 198.49 L284.00 190.00 L294.00 181.51 L304.00 178.00 L314.00 181.51 L324.00 190.00 L334.00 198.49 L344.00 202.00 L354.00 198.49 L364.00 190.00" fill="none" stroke="#83b8e9" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="244" cy="190.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="254" cy="198.48528137423858" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="264" cy="202.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="274" cy="198.48528137423858" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="284" cy="190.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="294" cy="181.51471862576142" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="304" cy="178.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="314" cy="181.51471862576142" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="324" cy="190.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="334" cy="198.48528137423858" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="344" cy="202.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="354" cy="198.48528137423858" r="2.1" fill="#83b8e9" stroke="none"/>
+<circle cx="364" cy="190.0" r="2.1" fill="#83b8e9" stroke="none"/>
+<path d="M240 230 H365" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226" y="234" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#62e4c7" text-anchor="start">Q</text>
+<path d="M244.00 242.00 L254.00 238.49 L264.00 230.00 L274.00 221.51 L284.00 218.00 L294.00 221.51 L304.00 230.00 L314.00 238.49 L324.00 242.00 L334.00 238.49 L344.00 230.00 L354.00 221.51 L364.00 218.00" fill="none" stroke="#62e4c7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="244" cy="242.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="254" cy="238.48528137423858" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="264" cy="230.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="274" cy="221.51471862576142" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="284" cy="218.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="294" cy="221.51471862576142" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="304" cy="230.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="314" cy="238.48528137423858" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="324" cy="242.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="334" cy="238.48528137423858" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="344" cy="230.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="354" cy="221.51471862576145" r="2.1" fill="#62e4c7" stroke="none"/>
+<circle cx="364" cy="218.0" r="2.1" fill="#62e4c7" stroke="none"/>
+<path d="M434 210 H526 M480 164 V256" fill="none" stroke="#29404b" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528" y="205" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" fill="#a8bbc2" text-anchor="start">I</text>
+<text x="485" y="162" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" fill="#a8bbc2" text-anchor="start">Q</text>
+<circle cx="453" cy="183" r="9" fill="#222638" stroke="#c0a7ee"/>
+<circle cx="453" cy="183" r="3.5" fill="#c0a7ee" stroke="none"/>
+<text x="453" y="170" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">01</text>
+<circle cx="507" cy="183" r="9" fill="#222638" stroke="#c0a7ee"/>
+<circle cx="507" cy="183" r="3.5" fill="#c0a7ee" stroke="none"/>
+<text x="507" y="170" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">00</text>
+<circle cx="453" cy="237" r="9" fill="#222638" stroke="#c0a7ee"/>
+<circle cx="453" cy="237" r="3.5" fill="#c0a7ee" stroke="none"/>
+<text x="453" y="256" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">11</text>
+<circle cx="507" cy="237" r="9" fill="#222638" stroke="#c0a7ee"/>
+<circle cx="507" cy="237" r="3.5" fill="#c0a7ee" stroke="none"/>
+<text x="507" y="256" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">10</text>
+<text x="590" y="182" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#f0ba73" text-anchor="start">SYMBOLS &gt; BITS</text>
+<text x="590" y="204" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#eef4f3" text-anchor="start">1011 0010 1101</text>
+<path d="M662 211 V225" fill="none" stroke="#f0ba73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="588" y="227" width="34" height="24" rx="3" fill="#101e29" stroke="#f0ba73" stroke-width="1" />
+<text x="605.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#f0ba73" text-anchor="middle">HDR</text>
+<rect x="624" y="227" width="76" height="24" rx="3" fill="#101e29" stroke="#f0ba73" stroke-width="1" />
+<text x="662.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#f0ba73" text-anchor="middle">DATA</text>
+<rect x="702" y="227" width="34" height="24" rx="3" fill="#101e29" stroke="#f0ba73" stroke-width="1" />
+<text x="719.0" y="242" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#f0ba73" text-anchor="middle">CRC</text>
+<rect x="771" y="174" width="146" height="78" rx="5" fill="#101e29" stroke="#62e4c7" stroke-width="1" />
+<text x="782" y="190" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#62e4c7" text-anchor="start">RECOVERED PDU</text>
+<rect x="781" y="197" width="125" height="13" rx="2" fill="#0d1922" stroke="#c0a7ee" stroke-width="1" />
+<text x="786" y="207" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="9" font-weight="700" fill="#c0a7ee" text-anchor="start">IP</text>
+<rect x="781" y="213" width="109" height="13" rx="2" fill="#0d1922" stroke="#83b8e9" stroke-width="1" />
+<text x="786" y="223" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="9" font-weight="700" fill="#83b8e9" text-anchor="start">TCP / UDP</text>
+<rect x="781" y="229" width="93" height="13" rx="2" fill="#0d1922" stroke="#f0ba73" stroke-width="1" />
+<text x="786" y="239" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="9" font-weight="700" fill="#f0ba73" text-anchor="start">PAYLOAD</text>
+<rect x="32" y="358" width="435" height="75" rx="6" fill="#101e29" stroke="#29404b" stroke-width="1" />
+<text x="46" y="380" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#83b8e9" text-anchor="start">PHYSICAL-LAYER EVIDENCE</text>
+<text x="46" y="400" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#eef4f3" text-anchor="start">Spectrum · I/Q samples · SNR · symbol error</text>
+<text x="46" y="417" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">Measure signal quality before interpreting payload.</text>
+<rect x="483" y="358" width="445" height="75" rx="6" fill="#101e29" stroke="#29404b" stroke-width="1" />
+<text x="497" y="380" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#62e4c7" text-anchor="start">NETWORK-LAYER EVIDENCE</text>
+<text x="497" y="400" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#eef4f3" text-anchor="start">Recovered frames · PCAP · flow metadata · logs</text>
+<text x="497" y="417" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">Inspect traffic only on authorized links.</text>
+<path d="M32 450 H928" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="473" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="500" fill="#a8bbc2" text-anchor="start">* FEC / CRC DEPEND ON THE RADIO LINK PROTOCOL</text>
+<text x="928" y="473" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="500" fill="#62e4c7" text-anchor="end">SCHEMATIC SIGNALS / NOT MEASURED DATA</text>
+</svg>

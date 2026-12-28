@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" aria-labelledby="title desc"><title id="title">Reachability is propagated. Policy selects the path.</title><desc id="desc">Four private AS numbers and a documentation prefix. Animated UPDATE propagation from origin through two transit ASes. Receiving AS chooses higher local preference in the illustrative policy.</desc><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#29404b" stroke-opacity=".25" stroke-width=".7"/></pattern><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#62e4c7" stroke-width="1"/></marker><style>@media (prefers-reduced-motion: reduce) { .motion { display:none; } }</style></defs>
+<rect x="1" y="1" width="958" height="460" rx="14" fill="#0b141c" stroke="#29404b" stroke-width="1" />
+<rect x="2" y="2" width="956" height="458" rx="13" fill="url(#grid)" stroke="none" stroke-width="1" opacity=".65"/>
+<text x="32" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#62e4c7" text-anchor="start">05</text>
+<text x="68" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">INTERDOMAIN ROUTING</text>
+<text x="928" y="32" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="end">BGP / CONTROL PLANE</text>
+<path d="M32 45 H928" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="78" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#eef4f3" text-anchor="start">Reachability is propagated. Policy selects the path.</text>
+<text x="32" y="103" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#a8bbc2" text-anchor="start">Example: two eBGP routes advertise the same documentation prefix to a receiving AS.</text>
+<path d="M236 225 H280 V174 H336" fill="none" stroke="#83b8e9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.03;0.055;0.255;0.28;1" dur="12s" repeatCount="indefinite"/><circle r="4" fill="#83b8e9"><animateMotion path="M236 225 H280 V174 H336" keyPoints="0;0;1;1" keyTimes="0;0.03;0.28;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<path d="M236 259 H280 V292 H336" fill="none" stroke="#c0a7ee" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.03;0.055;0.255;0.28;1" dur="12s" repeatCount="indefinite"/><circle r="4" fill="#c0a7ee"><animateMotion path="M236 259 H280 V292 H336" keyPoints="0;0;1;1" keyTimes="0;0.03;0.28;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<path d="M554 174 H608 V225 H660" fill="none" stroke="#83b8e9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.335;0.555;0.58;1" dur="12s" repeatCount="indefinite"/><circle r="4" fill="#83b8e9"><animateMotion path="M554 174 H608 V225 H660" keyPoints="0;0;1;1" keyTimes="0;0.31;0.58;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<path d="M554 292 H608 V259 H660" fill="none" stroke="#c0a7ee" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<g class="motion" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.335;0.555;0.58;1" dur="12s" repeatCount="indefinite"/><circle r="4" fill="#c0a7ee"><animateMotion path="M554 292 H608 V259 H660" keyPoints="0;0;1;1" keyTimes="0;0.31;0.58;1" calcMode="linear" dur="12s" repeatCount="indefinite"/></circle></g>
+<rect x="32" y="198" width="204" height="88" rx="7" fill="#101e29" stroke="#62e4c7" stroke-width="1" />
+<text x="46" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#62e4c7" text-anchor="start">ORIGIN</text>
+<text x="46" y="242" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#eef4f3" text-anchor="start">AS 64512</text>
+<text x="46" y="262" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">203.0.113.0/24</text>
+<rect x="336" y="137" width="218" height="75" rx="7" fill="#101e29" stroke="#83b8e9" stroke-width="1" />
+<text x="350" y="157" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#83b8e9" text-anchor="start">TRANSIT A</text>
+<text x="350" y="181" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#eef4f3" text-anchor="start">AS 64513</text>
+<text x="350" y="201" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">AS_PATH 64512</text>
+<rect x="336" y="255" width="218" height="75" rx="7" fill="#101e29" stroke="#c0a7ee" stroke-width="1" />
+<text x="350" y="275" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#c0a7ee" text-anchor="start">TRANSIT B</text>
+<text x="350" y="299" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#eef4f3" text-anchor="start">AS 64514</text>
+<text x="350" y="319" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">AS_PATH 64512</text>
+<rect x="660" y="198" width="268" height="88" rx="7" fill="#101e29" stroke="#f0ba73" stroke-width="1" />
+<text x="674" y="218" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#f0ba73" text-anchor="start">RECEIVING AS</text>
+<text x="674" y="242" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#eef4f3" text-anchor="start">AS 64515</text>
+<text x="674" y="262" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="500" fill="#a8bbc2" text-anchor="start">LOCAL POLICY</text>
+<g class="motion" opacity="0"><rect x="33" y="199" width="202" height="86" rx="6" fill="none" stroke="#62e4c7" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01;0.035;0.265;0.29;1" dur="12s" repeatCount="indefinite"/></g>
+<g class="motion" opacity="0"><rect x="337" y="138" width="216" height="73" rx="6" fill="none" stroke="#83b8e9" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.305;0.565;0.59;1" dur="12s" repeatCount="indefinite"/></g>
+<g class="motion" opacity="0"><rect x="337" y="256" width="216" height="73" rx="6" fill="none" stroke="#c0a7ee" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.305;0.565;0.59;1" dur="12s" repeatCount="indefinite"/></g>
+<g class="motion" opacity="0"><rect x="661" y="199" width="266" height="86" rx="6" fill="none" stroke="#f0ba73" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.59;0.615;0.915;0.94;1" dur="12s" repeatCount="indefinite"/></g>
+<text x="278" y="199" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">UPDATE</text>
+<text x="610" y="199" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="middle">UPDATE</text>
+<rect x="32" y="351" width="896" height="62" rx="6" fill="#0d1922" stroke="#29404b" stroke-width="1" />
+<text x="48" y="370" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="500" fill="#a8bbc2" text-anchor="start">IMPORT POLICY / TWO CANDIDATES</text>
+<text x="48" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#83b8e9" text-anchor="start">64513 64512</text>
+<text x="170" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">LOCAL_PREF 200</text>
+<text x="345" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#c0a7ee" text-anchor="start">64514 64512</text>
+<text x="467" y="391" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" fill="#a8bbc2" text-anchor="start">LOCAL_PREF 100</text>
+<rect x="690" y="362" width="222" height="39" rx="5" fill="#10272b" stroke="#62e4c7" stroke-width="1" />
+<text x="801" y="378" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#62e4c7" text-anchor="middle">SELECTED: VIA AS 64513</text>
+<text x="801" y="392" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#eef4f3" text-anchor="middle">higher local preference</text>
+<g class="motion" opacity="0"><rect x="691" y="363" width="220" height="37" rx="5" fill="none" stroke="#62e4c7" stroke-width="2" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.665;0.915;0.94;1" dur="12s" repeatCount="indefinite"/></g>
+<path d="M32 429 H928" fill="none" stroke="#29404b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="452" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="500" fill="#a8bbc2" text-anchor="start">ILLUSTRATIVE POLICY / PRIVATE ASNs / RFC 5737 PREFIX</text>
+<text x="928" y="452" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="500" fill="#62e4c7" text-anchor="end">UPDATE DIRECTION != DATA-FORWARDING DIRECTION</text>
+</svg>

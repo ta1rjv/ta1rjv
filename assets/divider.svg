@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="18" viewBox="0 0 960 18" role="img" aria-labelledby="title desc">
+<title id="title">Section divider</title><desc id="desc"></desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#29404b" stroke-opacity=".25" stroke-width=".7"/></pattern><style>@media (prefers-reduced-motion: reduce) { .motion { display:none; } }</style></defs>
+<rect x="1" y="1" width="958" height="16" rx="14" fill="#0b141c" stroke="#29404b" stroke-width="1"/><rect x="2" y="2" width="956" height="14" rx="13" fill="url(#grid)" opacity=".65"/>
+<path d="M32 9 H928" fill="none" stroke="#29404b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" /><path d="M32 9 H96" fill="none" stroke="#62e4c7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="100" cy="9" r="2" fill="#62e4c7"/></svg>

@@ -1,105 +1,69 @@
-<!-- ============================================================
-     TA1RJV · GITHUB PROFILE README
-     ============================================================ -->
+<!-- TA1RJV | Engineering profile | Local, self-contained SVG assets -->
 
 <div align="center">
-<a href="https://www.qrz.com/db/TA1RJV">
-  <img src="https://img.shields.io/badge/QRZ-TA1RJV-161b22?style=for-the-badge&logo=radio&logoColor=58a6ff" alt="QRZ"/>
-</a>
-<a href="https://github.com/ta1rjv?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" alt="Repositories"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=ta1rjv&label=VIEWS&color=1f6feb&style=for-the-badge" alt="Profile views"/>
-
+  <img src="assets/identity.svg" alt="TA1RJV — Cybersecurity &amp; Network Engineering. Infrastructure, traffic and defense." width="100%" />
 </div>
-
----
 
 ## About
 
-Amateur radio operator (TA1RJV) and RF-focused engineer working at the boundary between **physical systems and software** — from RF front-ends and antennas to DSP, SDR and embedded Linux.
+I'm **TA1RJV**, an engineer with a focus on **cybersecurity and network engineering**. My work and independent technical study center on network infrastructure, traffic analysis, security controls, and the operation of resilient systems.
 
-Not just making a system work, but understanding *why* it works, when it fails, and how the result can be reproduced.
-
----
-
-## Focus Areas
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**RF & Microwave**
-Front-ends · filters · impedance matching · transmission lines · frequency conversion · practical measurement
-
-**SDR & DSP**
-IQ processing · modulation · receiver/transmitter chains · software-controlled RF
-
-**Digital Communications**
-Weak-signal modes · synchronization · coding · bandwidth efficiency
-
-**Antennas & Propagation**
-Antenna systems · matching · LOS · Fresnel · rain/meteor scatter · EME · atmospheric effects
-
-</td>
-<td width="50%" valign="top">
-
-**Embedded Systems**
-Embedded Linux · Raspberry Pi · hardware interfaces · networking · automation
-
-**Engineering Software**
-RF-oriented tools · visualization · measurement interfaces · simulation · propagation utilities
-
-**Experimental Systems**
-Reverse engineering · undocumented hardware · measurement-driven characterization · test automation
-
-**Amateur Radio**
-VHF/UHF · microwave · QO-100 · DATV · weak-signal work under TA1RJV
-
-</td>
-</tr>
-</table>
-
----
-
-## Stack
+I approach security as a property of the entire system: how traffic is routed, where trust boundaries are enforced, what evidence is available, and whether the expected behavior can be verified. My RF and communications background informs how I think about signals, protocols, and measurement.
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,linux,raspberrypi,git,bash,js,html,css,vscode&theme=dark&perline=12" alt="Technical stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GNU%20Radio-161b22?style=flat-square&logo=gnuradio&logoColor=FF6600" alt="GNU Radio"/>
-<img src="https://img.shields.io/badge/HackRF%20·%20PlutoSDR-161b22?style=flat-square&logo=radio&logoColor=58a6ff" alt="SDR"/>
-<img src="https://img.shields.io/badge/KiCad-161b22?style=flat-square&logo=kicad&logoColor=314CB0" alt="KiCad"/>
-<img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=4dabcf" alt="NumPy"/>
-<img src="https://img.shields.io/badge/SciPy-161b22?style=flat-square&logo=scipy&logoColor=8CAAE6" alt="SciPy"/>
-<img src="https://img.shields.io/badge/LaTeX-161b22?style=flat-square&logo=latex&logoColor=008080" alt="LaTeX"/>
-
+  <img src="assets/architecture.svg" alt="Conceptual network architecture: Internet, firewall and routed DMZ, user and management zones, with sensors, SIEM correlation and incident response." width="100%" />
 </div>
 
----
-
-## Approach
-
-> Simulation describes what *should* happen. Documentation describes what is *expected*. Measurement describes what *actually* happens. The interesting engineering lives in the gap between the three.
-
-I approach problems from the **system level first** — treating RF hardware, DSP, software, antennas, propagation and instrumentation as parts of one engineering problem, not isolated domains. Results should be measurable, reproducible and physically consistent; unknowns, tolerances and measurement limits should be visible rather than hidden.
-
----
-
-## GitHub Activity
+## Technical domains
 
 <div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ta1rjv&theme=github_dark" height="160" alt="GitHub statistics"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ta1rjv&theme=github_dark&exclude=Jupyter%20Notebook" height="160" alt="Most committed language"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ta1rjv&theme=github_dark" width="94%" alt="GitHub profile details"/>
-
+  <img src="assets/domains.svg" alt="Network engineering: BGP, OSPF, VLANs, VPNs and firewalls. Security operations: SIEM, IDS/IPS, packet analysis, hunting and response. Authorized assessments: recon, enumeration and CTFs. Infrastructure: Linux, virtualization, containers, hardening and automation." width="100%" />
 </div>
 
----
+<details>
+<summary><b>Protocols, platforms &amp; tools</b></summary>
+
+| Domain | Technical focus |
+| :-- | :-- |
+| Network | TCP/IP, routing, switching, BGP, OSPF, VLANs, VPN, segmentation, DMZ |
+| Traffic analysis | Wireshark, tcpdump, Nmap, Zeek, Suricata |
+| Security operations | SIEM, ELK, log analysis, detection engineering, incident response |
+| Infrastructure | Linux, Docker, Kubernetes, virtualization, nftables, Nginx |
+| Automation & observability | Python, Bash, Ansible, Terraform, Git, Grafana, Prometheus, CI/CD |
+| Security assessment | Authorized labs, vulnerability validation, privilege escalation, adversary emulation, CTF |
+
+</details>
+
+## Engineering approach
+
+<div align="center">
+  <img src="assets/method.svg" alt="Model trust boundaries, observe packets and logs, test controlled scenarios, harden configurations, verify with repeatable evidence, and iterate." width="100%" />
+</div>
+
+The objective is not merely to make a service reachable. It is to know **why** it is reachable, which paths should be denied, and how to demonstrate both with evidence. Security testing belongs in authorized, controlled environments.
+
+## Protocol engineering
+
+The following visual models describe how I approach protocols, routing policy, and packet-level evidence. They are illustrative engineering models, not live telemetry.
+
+<div align="center">
+  <img src="assets/osi.svg" alt="Animated seven-layer OSI transmit path with conceptual TCP/IP mapping and protocol data units." width="100%" />
+  <br /><br />
+  <img src="assets/bgp.svg" alt="Animated eBGP propagation of a documentation prefix through two private transit ASes; example higher local preference selects one route." width="100%" />
+  <br /><br />
+  <img src="assets/packet-anatomy.svg" alt="Animated inspection of a 90-byte Ethernet II IPv4 TCP frame: Ethernet 14 B, IPv4 20 B, TCP 20 B, payload 32 B, FCS 4 B." width="100%" />
+</div>
+
+## From RF to network security
+
+My communications background connects physical-layer measurement with protocol-level analysis: from RF front ends and digital I/Q samples to frame recovery, IP traffic and security monitoring.
+
+<div align="center">
+  <img src="assets/rf-to-network.svg" alt="Animated conceptual receiver pipeline: RF front end, I/Q sampling, QPSK symbol decisions, link-dependent FEC and CRC, recovered IP traffic and authorized inspection." width="100%" />
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="100%" />
+  <br />
+  <sub>TA1RJV &nbsp;/&nbsp; Network engineering · Cybersecurity · Communications</sub>
+</div>
